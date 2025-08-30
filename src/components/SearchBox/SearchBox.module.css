@@ -1,0 +1,19 @@
+.box {
+  margin: 20px 0;
+}
+
+.box label {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 18px;
+  max-width: 320px;
+}
+
+.box input {
+  padding: 6px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  width: 100%;
+  box-sizing: border-box;
+}
